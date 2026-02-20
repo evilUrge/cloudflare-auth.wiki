@@ -6,10 +6,10 @@ The Admin Panel is your command center for managing the Cloudflare Auth Service.
 
 The main landing page after login is the **Projects** overview. Here you can see all your configured authentication projects at a glance.
 
-![Projects Dashboard (Light)](https://raw.githubusercontent.com/evilUrge/cloudflare-auth/main/docs/images/dashboard-light.png)
+![Projects Dashboard (Light)](https://cdn.evilurge.com/img/cloudflare-auth/dashboard-light.png)
 *Project Overview in Light Mode*
 
-![Projects Dashboard (Dark)](https://raw.githubusercontent.com/evilUrge/cloudflare-auth/main/docs/images/dashboard-dark.png)
+![Projects Dashboard (Dark)](https://cdn.evilurge.com/img/cloudflare-auth/dashboard-dark.png)
 *Project Overview in Dark Mode*
 
 ### Creating a Project
@@ -30,7 +30,7 @@ Once created, the system automatically generates:
 
 Clicking on a project takes you to its detailed configuration page.
 
-![Project Details](https://raw.githubusercontent.com/evilUrge/cloudflare-auth/main/docs/images/project-details-dark.png)
+![Project Details](https://cdn.evilurge.com/img/cloudflare-auth/project-details-dark.png)
 *Detailed Project Configuration*
 
 ### Key Settings:
@@ -47,7 +47,7 @@ Clicking on a project takes you to its detailed configuration page.
 
 Each project has its own isolated user base. Navigate to the **Users** tab within a project or use the global **Admin Users** section to manage platform administrators.
 
-![Admin Users](https://raw.githubusercontent.com/evilUrge/cloudflare-auth/main/docs/images/admin-users-dark.png)
+![Admin Users](https://cdn.evilurge.com/img/cloudflare-auth/admin-users-dark.png)
 *Platform Administrator Management*
 
 ### Features:
@@ -60,7 +60,7 @@ Each project has its own isolated user base. Navigate to the **Users** tab withi
 
 The **Audit Logs** section provides a complete history of all actions taken within the system. This is crucial for security compliance and troubleshooting.
 
-![Audit Logs](https://raw.githubusercontent.com/evilUrge/cloudflare-auth/main/docs/images/audit-logs-dark.png)
+![Audit Logs](https://cdn.evilurge.com/img/cloudflare-auth/audit-logs-dark.png)
 *Comprehensive System Audit Trail*
 
 ### Logged Events Include:
@@ -75,7 +75,7 @@ You can filter logs by **Project**, **Event Type**, **Status**, or **User ID**.
 
 The **Settings** page allows you to configure global parameters for the auth service.
 
-![Settings](https://raw.githubusercontent.com/evilUrge/cloudflare-auth/main/docs/images/settings-dark.png)
+![Settings](https://cdn.evilurge.com/img/cloudflare-auth/settings-dark.png)
 *Global System Configuration*
 
 ### Configurable Options:
@@ -88,7 +88,7 @@ The **Settings** page allows you to configure global parameters for the auth ser
 
 The Admin Panel includes a built-in **API Explorer** (powered by Swagger UI) to help you integrate your applications.
 
-![API Documentation](https://raw.githubusercontent.com/evilUrge/cloudflare-auth/main/docs/images/api-docs-dark.png)
+![API Documentation](https://cdn.evilurge.com/img/cloudflare-auth/api-docs-dark.png)
 *Interactive API Explorer*
 
 Here you can:
