@@ -1,7 +1,7 @@
 # Welcome to Cloudflare Auth Service
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/evilUrge/cloudflare-auth/main/admin/public/logo_dark.svg" alt="Auth Service Logo" width="200" />
+  <img src="https://cdn.evilurge.com/img/cloudflare-auth/logo_dark.svg" alt="Auth Service Logo" width="200" />
 </p>
 
 ## Overview
