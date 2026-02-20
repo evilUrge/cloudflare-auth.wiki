@@ -1,0 +1,4 @@
+- [Home](Home)
+- [Installation](Installation)
+- [Admin Panel](Admin-Panel)
+- [API Reference](API)
