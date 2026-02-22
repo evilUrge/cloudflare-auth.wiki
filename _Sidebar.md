@@ -2,3 +2,5 @@
 - [Installation](Installation)
 - [Admin Panel](Admin-Panel)
 - [API Reference](API)
+---
+- [Comparison: Better Auth](Comparison-Better-Auth)
